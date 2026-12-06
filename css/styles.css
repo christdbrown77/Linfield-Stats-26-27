@@ -169,6 +169,24 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
 .last5-total-row th { font-size: .72rem; letter-spacing: .08em; text-align: left; text-transform: uppercase; }
 .last5-total-row td { text-align: center; }
 
+.appearances-section { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 0 80px; }
+.appearances-table-wrap { max-width: 650px; margin: 0 auto; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+.appearances-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.appearances-table th { padding: 10px 6px 8px; color: #fff; background: var(--green); border: 0; font-size: .68rem; letter-spacing: .08em; text-align: center; text-transform: uppercase; vertical-align: bottom; }
+.appearances-table th:first-child { padding: 14px 18px; border-radius: 9px 0 0 0; text-align: left; vertical-align: middle; }
+.appearances-table th:last-child { border-radius: 0 9px 0 0; }
+.appearances-col-opp { display: block; margin: 0 auto; writing-mode: vertical-rl; transform: rotate(180deg); font-size: .6rem; font-weight: 600; letter-spacing: .02em; text-transform: none; white-space: nowrap; opacity: .85; }
+.appearances-table td { padding: 10px; color: var(--ink); border-bottom: 1px solid var(--line); font-weight: 500; text-align: center; }
+.appearances-table td:first-child { padding-left: 18px; text-align: left; white-space: nowrap; }
+.appearances-table tbody tr:last-child td { border-bottom: 0; }
+.appearances-table tbody tr:hover { background: #f7fbff; }
+.appearance-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; }
+.appearance-dot.started { background: var(--win); }
+.appearance-dot.sub { background: var(--lime); }
+.appearance-dot.absent { background: var(--loss); }
+.appearances-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 14px 2px 0; color: var(--muted); font-size: .78rem; }
+.appearances-legend .appearance-dot { margin-right: 2px; vertical-align: middle; }
+
 .last-season-section { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 0 80px; }
 .last-season-table-wrap { max-width: 650px; margin: 0 auto; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
 .last-season-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
@@ -215,9 +233,9 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
   .contents-list li { display: flex; }
   .contents-list a { width: 100%; justify-content: center; text-align: center; padding: 12px 10px; font-size: .88rem; }
 
-  .squad-section, .matches-section, .runin-section, .goalscorer-section, .summary-section, .goals-by-game-section, .last5-section, .last-season-section, .potm-section { padding-bottom: 56px; }
+  .squad-section, .matches-section, .runin-section, .goalscorer-section, .summary-section, .goals-by-game-section, .last5-section, .appearances-section, .last-season-section, .potm-section { padding-bottom: 56px; }
 
-  .squad-table-wrap, .matches-table-wrap, .runin-table-wrap, .goalscorer-table-wrap, .summary-table-wrap, .goals-by-game-table-wrap, .last5-table-wrap, .last-season-table-wrap, .potm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .squad-table-wrap, .matches-table-wrap, .runin-table-wrap, .goalscorer-table-wrap, .summary-table-wrap, .goals-by-game-table-wrap, .last5-table-wrap, .appearances-table-wrap, .last-season-table-wrap, .potm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .squad-table th, .squad-table td, .goalscorer-table th, .goalscorer-table td, .summary-table th, .summary-table td, .last5-table th, .last5-table td, .potm-table th, .potm-table td { padding: 13px 14px; }
 }
 
