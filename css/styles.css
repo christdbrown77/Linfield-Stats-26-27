@@ -253,6 +253,18 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
 
   .squad-table-wrap, .matches-table-wrap, .runin-table-wrap, .goalscorer-table-wrap, .summary-table-wrap, .goals-by-game-table-wrap, .last5-table-wrap, .appearances-table-wrap, .last-season-table-wrap, .league-table-wrap, .potm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .squad-table th, .squad-table td, .goalscorer-table th, .goalscorer-table td, .summary-table th, .summary-table td, .last5-table th, .last5-table td, .potm-table th, .potm-table td { padding: 13px 14px; }
+
+  .league-table-wrap { overflow-x: visible; }
+  .league-table { font-size: .68rem; table-layout: fixed; }
+  .league-table th, .league-table td { padding: 8px 3px; }
+  .league-table th:first-child, .league-table td:first-child { padding-left: 8px; width: 24px; }
+  .league-table th:nth-child(2), .league-table td:nth-child(2) { white-space: normal; padding-left: 6px; }
+  .league-team-full { display: none; }
+  .league-team-short { display: inline; }
+}
+
+@media (min-width: 561px) {
+  .league-team-short { display: none; }
 }
 
 /* Matches and Cup Run-in swap their table for a card list any time the
