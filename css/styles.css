@@ -217,6 +217,9 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
 .league-table-us { background: #f0f8ff; }
 .league-table-us td { color: var(--green-dark); font-weight: 700; }
 .league-table-us td:nth-child(5) { color: var(--win); }
+.league-table-capped { background: #f4f4f4; }
+.league-table-capped td { color: var(--muted); }
+.league-table-capped td:nth-child(5) { color: var(--muted); font-weight: 500; }
 
 .potm-section { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 0 80px; }
 .potm-table-wrap { max-width: 650px; margin: 0 auto; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
