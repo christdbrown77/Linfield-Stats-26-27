@@ -202,6 +202,22 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
 .last-season-total-row th { font-size: .72rem; letter-spacing: .08em; text-align: left; text-transform: uppercase; }
 .last-season-total-row td { text-align: center; }
 
+.league-table-section { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 0 80px; }
+.league-table-wrap { max-width: 650px; margin: 0 auto; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
+.league-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.league-table th { padding: 14px 18px; color: #fff; background: var(--green); border: 0; font-size: .68rem; letter-spacing: .08em; text-align: left; text-transform: uppercase; }
+.league-table th:first-child { border-radius: 9px 0 0 0; }
+.league-table th:last-child { border-radius: 0 9px 0 0; text-align: center; }
+.league-table th:not(:first-child):not(:nth-child(2)), .league-table td:not(:first-child):not(:nth-child(2)) { text-align: center; }
+.league-table td { padding: 13px 18px; color: var(--ink); border-bottom: 1px solid var(--line); font-weight: 500; }
+.league-table td:nth-child(5) { color: var(--green-dark); font-weight: 700; }
+.league-table td.win { color: var(--win); font-weight: 700; white-space: nowrap; }
+.league-table tbody tr:last-child td { border-bottom: 0; }
+.league-table tbody tr:hover { background: #f7fbff; }
+.league-table-us { background: #f0f8ff; }
+.league-table-us td { color: var(--green-dark); font-weight: 700; }
+.league-table-us td:nth-child(5) { color: var(--win); }
+
 .potm-section { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 0 80px; }
 .potm-table-wrap { max-width: 650px; margin: 0 auto; overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
 .potm-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
@@ -233,9 +249,9 @@ h2 { color: var(--green-dark); font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spa
   .contents-list li { display: flex; }
   .contents-list a { width: 100%; justify-content: center; text-align: center; padding: 12px 10px; font-size: .88rem; }
 
-  .squad-section, .matches-section, .runin-section, .goalscorer-section, .summary-section, .goals-by-game-section, .last5-section, .appearances-section, .last-season-section, .potm-section { padding-bottom: 56px; }
+  .squad-section, .matches-section, .runin-section, .goalscorer-section, .summary-section, .goals-by-game-section, .last5-section, .appearances-section, .last-season-section, .league-table-section, .potm-section { padding-bottom: 56px; }
 
-  .squad-table-wrap, .matches-table-wrap, .runin-table-wrap, .goalscorer-table-wrap, .summary-table-wrap, .goals-by-game-table-wrap, .last5-table-wrap, .appearances-table-wrap, .last-season-table-wrap, .potm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .squad-table-wrap, .matches-table-wrap, .runin-table-wrap, .goalscorer-table-wrap, .summary-table-wrap, .goals-by-game-table-wrap, .last5-table-wrap, .appearances-table-wrap, .last-season-table-wrap, .league-table-wrap, .potm-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .squad-table th, .squad-table td, .goalscorer-table th, .goalscorer-table td, .summary-table th, .summary-table td, .last5-table th, .last5-table td, .potm-table th, .potm-table td { padding: 13px 14px; }
 }
 
