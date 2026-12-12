@@ -36,7 +36,7 @@ Everything lives in one `index.html`, structured as a sequence of independent `<
 </section>
 ```
 
-Current sections, in page order: birthday banner, Jump-to contents nav, Squad, Matches, NI Youth Cup Run-in, Season Summary, Goalscorers, Goals by Game, Scorers – Last 5 Games, Last Season, Player of the Month.
+Current sections, in page order: birthday banner, Jump-to contents nav, Squad, Matches, NI Youth Cup Run-in, Season Summary, Goalscorers, Goals by Game, Scorers – Last 5 Games, Appearances, League Table, Player of the Month.
 
 Each section is self-contained — its own `X-section`/`X-table-wrap`/`X-table` CSS block, independent of the others. When adding a new section, copy this pattern (including the matching CSS block in `css/styles.css`) rather than trying to generalize/share markup across sections.
 
